@@ -1,0 +1,273 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quesería Güero</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f8fffd;
+      color:#333;
+    }
+
+    header{
+      background:#5BC0BE;
+      color:white;
+      text-align:center;
+      padding:50px 20px;
+    }
+
+    header h1{
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:1.2rem;
+    }
+
+    .hero{
+      background:url('https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?q=80&w=1600&auto=format&fit=crop') center/cover;
+      height:350px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .hero-text{
+      background:rgba(0,0,0,0.5);
+      color:white;
+      padding:30px;
+      border-radius:15px;
+      text-align:center;
+    }
+
+    .section{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:60px 0;
+    }
+
+    .section h2{
+      text-align:center;
+      color:#5BC0BE;
+      margin-bottom:40px;
+      font-size:2.2rem;
+    }
+
+    /* ESQUEMA */
+
+    .esquema{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+    }
+
+    .paso{
+      background:white;
+      width:220px;
+      padding:20px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      text-align:center;
+      transition:0.3s;
+    }
+
+    .paso:hover{
+      transform:translateY(-5px);
+    }
+
+    .paso h3{
+      color:#5BC0BE;
+      margin-bottom:10px;
+    }
+
+    .icon{
+      font-size:50px;
+      margin-bottom:15px;
+    }
+
+    /* PRODUCTOS */
+
+    .productos{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:25px;
+    }
+
+    .card{
+      width:300px;
+      background:white;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.03);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+      text-align:center;
+    }
+
+    .card-content h3{
+      color:#5BC0BE;
+      margin-bottom:10px;
+    }
+
+    .precio{
+      color:#e6a700;
+      font-size:1.4rem;
+      margin-top:10px;
+      font-weight:bold;
+    }
+
+    footer{
+      background:#333;
+      color:white;
+      text-align:center;
+      padding:25px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+
+      header h1{
+        font-size:2rem;
+      }
+
+      .hero{
+        height:250px;
+      }
+
+      .hero-text h2{
+        font-size:1.5rem;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Quesos el Güero</h1>
+    <p>el sabor que enamora</p>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>El auténtico sabor del queso tradicional</h2>
+      <p>Hecho con amor y pasión artesanal</p>
+    </div>
+  </section>
+
+  <!-- ESQUEMA -->
+
+  <section class="section">
+    <h2>¿Cómo se hace el queso?</h2>
+
+    <div class="esquema">
+
+      <div class="paso">
+        <div class="icon">🥛</div>
+        <h3>1. Leche Fresca</h3>
+        <p>Se obtiene leche natural de alta calidad.</p>
+      </div>
+
+      <div class="paso">
+        <div class="icon">🔥</div>
+        <h3>2. Calentamiento</h3>
+        <p>La leche se calienta cuidadosamente.</p>
+      </div>
+
+      <div class="paso">
+        <div class="icon">🧪</div>
+        <h3>3. Cuajado</h3>
+        <p>Se agrega cuajo para separar sólidos y suero.</p>
+      </div>
+
+      <div class="paso">
+        <div class="icon">🔪</div>
+        <h3>4. Corte</h3>
+        <p>La cuajada se corta para formar textura.</p>
+      </div>
+
+      <div class="paso">
+        <div class="icon">🧀</div>
+        <h3>5. Moldeado</h3>
+        <p>El queso toma forma y se prensa.</p>
+      </div>
+
+      <div class="paso">
+        <div class="icon">⏳</div>
+        <h3>6. Maduración</h3>
+        <p>Algunos quesos reposan para intensificar sabor.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+
+  <section class="section">
+    <h2>Nuestros Productos</h2>
+
+    <div class="productos">
+
+      <div class="card">
+        <img src="a/foto1.jfif" alt="Requeson">
+        <div class="card-content">
+          <h3>Requeson</h3>
+          <p>Especial para hacerce unos buenos tacos.</p>
+          <div class="precio">$40 MXN</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="a/foto2.jfif" alt="queso">
+        <div class="card-content">
+          <h3>Queso</h3>
+          <p>Perfecto para acompañar.</p>
+          <div class="precio">$50 MXN</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="a/foto3.jfif" alt="quesillo">
+        <div class="card-content">
+          <h3>quesillo</h3>
+          <p>Perfecto para quesadillas y platillos mexicanos.</p>
+          <div class="precio">$60 MXN</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Quesería Güero | Sabor artesanal mexicano</p>
+  </footer>
+
+</body>
+</html>
